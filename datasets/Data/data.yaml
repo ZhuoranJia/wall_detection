@@ -1,0 +1,6 @@
+train: C:\Users\SID-DRW\OneDrive - Delft University of Technology\Desktop\gzpi\wall_detection\datasets\Data\train
+val: C:\Users\SID-DRW\OneDrive - Delft University of Technology\Desktop\gzpi\wall_detection\datasets\Data\valid
+test: C:\Users\SID-DRW\OneDrive - Delft University of Technology\Desktop\gzpi\wall_detection\datasets\Data\test
+
+nc: 4
+names: ['Heavy Damage', 'Minor Damage', 'Moderate Damage', 'Undamage']
