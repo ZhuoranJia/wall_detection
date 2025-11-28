@@ -4,7 +4,7 @@ import os
 import cv2
 import uuid
 
-
+#
 app = Flask(__name__)
 UPLOAD_FOLDER = 'uploads'
 RESULT_FOLDER = 'results'
